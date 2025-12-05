@@ -1,0 +1,9 @@
+click==8.1.7
+colorama==0.4.6
+joblib==1.4.2
+numpy==1.26.4
+opencv-python
+pillow
+scikit-learn
+scipy
+threadpoolctl
